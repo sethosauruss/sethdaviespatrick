@@ -59,15 +59,15 @@
 <section class="section">
   <p class="eyebrow reveal">Home lab</p>
   <h2 class="reveal">The network I have built</h2>
-  <p class="lede reveal" style="margin-bottom:1.6rem">A self-built lab that simulates a small enterprise environment. This is the network as built: a dedicated firewall, a managed switch and four separated VLANs.</p>
+  <p class="lede reveal" style="margin-bottom:1.6rem">A self-built lab that simulates a small enterprise environment. This is the network as built: a dedicated firewall, a managed switch, a two-node Proxmox cluster and four separated VLANs.</p>
   <figure class="lab reveal" data-lab data-base="">
   <div class="lab-head"><span class="chip progress">Built and running</span><span class="lab-hint">Interactive. Hover, tap or use the keyboard.</span></div>
   <div class="lab-host" aria-live="off"></div>
   <div class="lab-panel" aria-live="polite"><p class="lab-hint">Hover, tap or focus a node to see what it does.</p></div>
   <div class="lab-text lab-fallback"><p><strong>Network as built, as a list.</strong></p>
-    <ul><li>Internet to a pfSense firewall on an HP EliteDesk 800 G3 Mini, then a TL-SG108E managed switch.</li><li>Four firewalled VLANs: Trusted (10) with the Raspberry Pi 5, Lab (20) with Kali and DVWA, IoT/DMZ (30), and Management (99) with the Proxmox host and JetKVM.</li></ul></div>
+    <ul><li>Internet to a pfSense firewall on an HP EliteDesk 800 G3 Mini, then a TL-SG108E managed switch.</li><li>Four firewalled VLANs: Trusted (10) with the Raspberry Pi 5, Lab (20) with Kali and DVWA, IoT/DMZ (30), and Management (99) with the two-node Proxmox cluster and JetKVM.</li></ul></div>
   <details class="lab-text"><summary>Text version of this diagram</summary>
-    <ul><li>Internet to a pfSense firewall on an HP EliteDesk 800 G3 Mini, then a TL-SG108E managed switch.</li><li>Four firewalled VLANs: Trusted (10) with the Raspberry Pi 5, Lab (20) with Kali and DVWA, IoT/DMZ (30), and Management (99) with the Proxmox host and JetKVM.</li></ul></details>
+    <ul><li>Internet to a pfSense firewall on an HP EliteDesk 800 G3 Mini, then a TL-SG108E managed switch.</li><li>Four firewalled VLANs: Trusted (10) with the Raspberry Pi 5, Lab (20) with Kali and DVWA, IoT/DMZ (30), and Management (99) with the two-node Proxmox cluster and JetKVM.</li></ul></details>
 </figure>
   <div class="actions reveal"><a class="btn" href="projects/homelab.html">Full home lab write-up <span class="arr">&rarr;</span></a></div>
 </section>
@@ -76,7 +76,7 @@
   <p class="eyebrow reveal">Projects</p>
   <h2 class="reveal">Proof of the work</h2>
   <div class="grid three">
-    <article class="card reveal"><div class="top"><h3><a href="projects/homelab.html">Cybersecurity home lab</a></h3><span class="chip progress">In progress</span></div><p>A built and running rack with pfSense, a Proxmox host and four VLANs. Attack testing is the current phase.</p><span class="more">Open <span class="arr">&rarr;</span></span></article>
+    <article class="card reveal"><div class="top"><h3><a href="projects/homelab.html">Cybersecurity home lab</a></h3><span class="chip progress">In progress</span></div><p>A built and running rack with pfSense, a two-node Proxmox cluster and four VLANs. Attack testing is the current phase.</p><span class="more">Open <span class="arr">&rarr;</span></span></article>
     <article class="card reveal"><div class="top"><h3><a href="projects/uni-coursework.html">University coursework</a></h3><span class="chip done">Completed</span></div><p>Security reports and case studies from my degree, including a healthcare threat analysis and two group projects.</p><span class="more">Open <span class="arr">&rarr;</span></span></article>
     <article class="card reveal"><div class="top"><h3><a href="projects/savestate.html">SaveState</a></h3><span class="chip progress">In progress</span></div><p>A game logging app in the spirit of Letterboxd. Early development.</p><span class="more">Open <span class="arr">&rarr;</span></span></article>
   </div>
